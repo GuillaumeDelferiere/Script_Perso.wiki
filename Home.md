@@ -22,13 +22,6 @@ Les différentes fonctionnalités de ce programme de gestion d'inventaire ont é
 - Réaliste : Le rapport doit être facile à lire, avec un formatage clair et structuré
 - Temporelle : Fonction implémentée dans la deuxième version après la consolidation des fichiers
 
-## Mise à jour et modifications des données 
-- Spécifique : Permettre d'ajouter, modifier ou supprimer des produits directement dans la base consolidée
-- Mesurable : Les changements doivent être effectifs immédiatement après validation
-- Atteignable : Interface en ligne de commande avec des instructions simples
-- Réaliste : Validation des entrées pour éviter les erreurs
-- Temporellement défini : Disponible dans une version ultérieure après la consolidation et la recherche
-
 # Rapport sur l'utilisation des outils IA
 ## Outils utilisés
 - ChatGPT : Utilisé pour générer des scripts et résoudre des problèmes techniques
