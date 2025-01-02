@@ -32,3 +32,4 @@ Les différentes fonctionnalités de ce programme de gestion d'inventaire ont é
 - Difficultés rencontrées : L'exactitude du code parfois pas au rendez-vous et demande donc parfois une configuration manuelle
 
 # Vidéo de démonstration
+[Lien vers la vidéo de présentation](https://ephec-my.sharepoint.com/:v:/g/personal/he202286_students_ephec_be/EV1LCjXlZhpEqt295p3ugtMBGEffaDylY7GQE4m22BAhEQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ambhlu)
